@@ -1,0 +1,6 @@
+Flask
+flask-cors
+requests
+pandas
+scikit-learn
+numpy
